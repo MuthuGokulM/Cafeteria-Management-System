@@ -20,4 +20,4 @@ run: ./bin/main
 	./bin/main
 
 clean:
-	rm -rf ./bin ./build
+	rm -rf ./bin ./build *.dat *.txt
