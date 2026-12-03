@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "products.h"
+#include "product.h"
 #include "file.h"
 
 typedef void (*MenuFunction)();

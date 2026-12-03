@@ -1,7 +1,7 @@
 #ifndef FILE_H
 #define FILE_H
 
-#include "products.h"
+#include "product.h"
 
 #define PRODUCT_FILE "products.dat"
 #define BILL_FILE "bills.dat"
